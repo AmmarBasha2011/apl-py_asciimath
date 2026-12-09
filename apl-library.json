@@ -1,20 +1,20 @@
 {
-  "name": "py_asciimath",
-  "package": "py-asciimath",
-  "version": "1.0.0",
-  "title": "مكتبة py_asciimath — مكتبة py_asciimath للغة APL للغة APL",
-  "description": "مكتبة py_asciimath للغة APL. كلمات عربية للغة APL تلف حزمة py_asciimath.",
-  "entry": "py_asciimath_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "py-asciimath"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "py_asciimath"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-py_asciimath"
+ "name": "py_asciimath",
+ "package": "py-asciimath",
+ "version": "1.0.0",
+ "title": "مكتبة py_asciimath للغة APL",
+ "description": "مكتبة py_asciimath للغة APL. كلمات عربية للغة APL تلف حزمة py_asciimath.",
+ "entry": "py_asciimath_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "py-asciimath"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "py_asciimath"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-py_asciimath"
 }
