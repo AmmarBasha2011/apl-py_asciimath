@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة py_asciimath للغة APL
 
 مكتبة py_asciimath للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `py_asciimath`.
